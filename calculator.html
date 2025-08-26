@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            padding: 0;
+            margin: 0;
+            font-family: 'Orbitron', sans-serif;
+        }
+
+        body {
+            background-color: #0d0d0d;
+            color: white;
+            padding: 20px;
+        }
+
+        main {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background-color: #1a1a1a;
+            padding: 20px 10px;
+            border-radius: 12px;
+            max-width: 380px;
+        }
+
+        .btns {
+           display: flex;
+            gap: 10px;
+            margin-top: 10px;
+            width: 90%;
+        }
+        #input{
+            width: 315px;
+            height: 50px;
+            padding: 15px;
+            font-size: 26px;
+            border: none;
+            border-radius: 8px;
+            background-color: #2b2b2b;
+            color: rgb(67, 141, 67);
+            margin-bottom: 20px;
+            text-align: left;
+        }
+
+        
+        button {
+            height: 70px;
+            width: 80px;
+            font-size: 18px;
+            font-weight: 600;
+            background-color: #333;
+            color: white;
+            border: none;
+            border-radius: 6px;
+           
+        }
+
+        
+        
+
+        .btn {
+            height: 70px;
+            width: 80px;
+            font-size: 20px;
+            font-weight: bold;
+            border: none;
+            border-radius: 6px;
+            background-color: rgb(67, 141, 67);
+            color: white;
+            
+        }
+        #gen{
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <div id="input"></div>
+        <div id="gen">
+            <div class="btns">
+                <button class="bt" onclick="Seven()" >7</button>
+                <button class="bt" onclick="Eight()" >8</button>
+                <button class="bt" onclick="Nine()">9</button>
+                <button class="btn" onclick="Plus()">+</button>
+            </div>
+            <div class="btns">
+                <button onclick="Four()" class="bt">4</button>
+                <button class="bt" onclick="Five()">5</button>
+                <button onclick="Six()" class="bt">6</button>
+                <button class="btn" onclick="Minus()">-</button>
+            </div>
+            <div class="btns">
+                <button onclick="One()" class="bt">1</button>
+                <button onclick="Two()" class="bt">2</button>
+                <button onclick="Three()" class="bt">3</button>
+                <button class="btn" onclick="Multiply()">×</button>
+            </div>
+            <div class="btns">
+                <button class="bt" onclick="Percent()">%</button>
+                <button onclick="Zero()" class="bt">0</button>
+                <button onclick="Decimal()" class="bt">.</button>
+                <button class="btn" onclick="Division()">÷</button>
+
+            </div>
+            <div class="btns">
+                <button class="bt" onclick="Power()">x²</button>
+                <button class="bt">±</button>
+                <button class="bt" onclick="AC()">AC</button>
+                <button onclick="equals()" class="btn">=</button>
+
+
+            </div>
+        </div>
+
+    </main>
+</body>
+
+</html>
+<script>
+    // let one = 1
+    // let two = 2
+    // let three = 3
+    // let four = 4
+    // let five = 5
+    // let six = 6
+    // let seven = 7
+    // let eight = 8
+    // let nine = 9
+    // let zero = 0
+
+    let input = document.getElementById('input')
+   
+    function AC() {
+        input.innerHTML = "";
+    }
+     function One() {
+         input.innerHTML += +1
+    }
+     function Two() {
+         input.innerHTML += +2
+         console.log(input);
+    }
+    function Three() {
+         input.innerHTML += +3
+         console.log(input);
+    }
+    function Four() {
+         input.innerHTML += +4
+         console.log(input);
+    }
+    function Five() {
+         input.innerHTML += +5
+         console.log(input);
+    }
+    function Six() {
+         input.innerHTML += +6
+         console.log(input);
+    }
+    function Seven() {
+         input.innerHTML += +7
+         console.log(input);
+    }
+    function Eight() {
+         input.innerHTML += +8
+         console.log(input);
+    }
+    function Nine() {
+         input.innerHTML += +9
+         console.log(input);
+    }
+    function Zero() {
+         input.innerHTML += +0
+         console.log(input);
+    }
+    function Zero() {
+         input.innerHTML += +0
+         console.log(input);
+    }
+    function Power() {
+         input.innerHTML += "**"
+         console.log(input);
+    }
+    function Plus() {
+         input.innerHTML += "+"
+         console.log(input);
+    }
+    function Minus() {
+         input.innerHTML += "-"
+         console.log(input);
+    }
+    function Division() {
+         input.innerHTML += "/"
+         console.log(input);
+    }
+    function Multiply() {
+         input.innerHTML += "*"
+         console.log(input);
+    }
+    function Percent() {
+         input.innerHTML += "%"
+         console.log(input);
+    }
+    function Decimal() {
+         input.innerHTML += "."
+         console.log(input);
+    }
+    function equals() {
+        input.innerHTML = eval(input.innerHTML);
+    }
+
+    
+        
+
+</script>
